@@ -70,4 +70,4 @@ All classical and modern physics/mathematics roots are explicitly credited in [D
 
 ## License
 
-[MIT](LICENSE)
+[Apache-2.0](LICENSE)
